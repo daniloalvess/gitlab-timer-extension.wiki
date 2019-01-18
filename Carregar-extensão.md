@@ -1,6 +1,6 @@
 # Como instalar?
 
-### 1 - Baixar a última versão de descompactar:
+### 1 - Baixar a última versão e descompactar:
 https://github.com/daniloalvess/gitlab-timer-extension/releases
 
 ### 2 - No navegador Chrome > Mais Ferramentas > Extensões
